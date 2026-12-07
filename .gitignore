@@ -1,0 +1,16 @@
+# Entorno y secretos
+venv/
+.venv/
+.env
+credentials/
+
+# Python
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Editor / SO
+.vscode/
+.DS_Store
